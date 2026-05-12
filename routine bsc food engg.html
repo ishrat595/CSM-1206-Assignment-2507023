@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        table,
+        tr,
+        th,
+        td {
+
+            border-color: black;
+            border-width: 1px;
+            border-style: solid;
+            padding: 1px;
+            border-collapse: collapse;
+            text-align: center;
+            border-width: 2px;
+            background-color: rgb(225, 255, 0);
+
+        }
+
+        /*universal selector*/
+        th {
+            background-color: rgb(0, 36, 128);
+            color: aqua;
+        }
+
+
+
+        tr:hover{
+            color:white;
+        }
+
+
+        /*id seletor*/
+        #room-401 {
+            text-align: left;
+        }
+
+        #receptor {
+            text-align: right;
+            font-size: small;
+        }
+
+        #memo {
+            text-align: left;
+        }
+
+        #copy {
+            text-align: left;
+        }
+
+
+        /*class selector*/
+        .dean {
+            text-align: right;
+        }
+    </style>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <table>
+        <caption>
+        <tr>
+            <th>Activities
+            </th>
+            <th>Calender</th>
+            <th rowspan="4">Faculty of Agricultural Engineering and Technololgy
+                <h6>Bangladesh Agricultural University
+                    Mymensingh-2202</h6>
+
+            </th>
+            <th>Name of Subject</th>
+            <th>Credit</th>
+            <th>Subjects</th>
+            <th>Credit</th>
+        </tr>
+        <tr>
+            <td>Description</td>
+            <td>Level-1 Semester-2 (July-December/2025)</td>
+            <td>FET 1201 Energy and Mass Balance in Food Processing</td>
+            <td>2</td>
+            <td> AS 1204 Animal Science</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>Class Start</td>
+            <td>01.03.2026</td>
+            <td>IWM 1203 Fluid Mechanics</td>
+            <td>2</td>
+            <td rowspan="2">LAN 1202 <br>Communicative English</td>
+            <td rowspan="2">1</td>
+        </tr>
+        <tr>
+            <td>Class Test</td>
+            <td> 07.06.2026-18.06.2026</td>
+            <td>IWM 1204 Fluid MEchanics</td>
+            <td>1
+
+            </td>
+
+        </tr>
+        <tr>
+            <td>Class Ceases
+
+            </td>
+            <td>10.07.2026</td>
+            <th rowspan="4">Class Routine for B. Sc. Food Eng <br>
+                Level-1 Semester-2 <br> (July-December/25)
+
+            </th>
+            <td>CSM 1209 Vector Analysis and Differential Equation </td>
+            <td>3</td>
+            <td rowspan="2">CBOT 1201 Crop Physiology and Food Quality </td>
+            <td rowspan="2">2</td>
+        </tr>
+        <tr>
+            <td>Exam Preparatory Recess</td>
+            <td>10.07.2026-18.07.2026</td>
+            <td>CSM 1205 Computer Programing and Aplication</td>
+            <td>2
+
+            </td>
+        </tr>
+        <tr>
+            <td>Final Exam (Theory and Practical)</td>
+            <td>19.07.2026-20.08.2026</td>
+            <td>CSM 1206 Computer Programing and Aplication</td>
+            <td>1</td>
+            <td rowspan="2">CBOT 1202 Crop Physiology and Food Quality</td>
+            <td rowspan="2">1</td>
+        </tr>
+        <tr>
+            <td>Preparation and Publication of</td>
+            <td>21.08.2026-03.09.2026</td>
+            <td>AS 1203 Animal Science</td>
+            <td>2</td>
+        </tr>
+
+
+        </caption>
+    </table>
+    <br>
+    <table>
+        <caption>
+        <tr>
+            <td>Period <br>
+                Day</td>
+            <td>1<sup>st</sup> Period <br>8:00-8:55</td>
+            <td>2<sup>nd</sup> Period <br>9:00-9:55</td>
+            <td>3<sup>rd</sup> Period <br>10:00-10:55</td>
+            <td>4<sup>th</sup> Period <br>11:00-11:55</td>
+            <td>5 <sup>th</sup> Period <br>12:00-12:55</td>
+            <td> </td>
+            <td>6 <sup>th</sup> Period <br>2:30-3:25</td>
+            <td>7 <sup>th</sup> Period <br>3:30-4:25</td>
+            <td>8 <sup>th</sup> Period <br>4:30-5:25</td>
+        </tr>
+        <tr>
+            <td>Sunday</td>
+            <td>AS 1203 Animal Science</td>
+            <td>IWM 1203 Fluid Mechanics</td>
+
+            <td> CSM 1203 Vector Analysis and Differential Equation</td>
+            <td></td>
+            <td></td>
+            <td rowspan="5">
+                <h1>R <br>E <br>C <br>E <br> S <br> S</h1>
+
+            </td>
+            <td></td>
+            <td colspan="2">AS 1204 Animal Science Gr-A <br>LAN 1202 Communicative English Gr-B</td>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>FET 1201 Energy and Mass Balance in Food Processing</td>
+            <td>CBOT 1201 Crop Physiology and Food Quality</td>
+            <td>AS 1203 Animal Science</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td colspan="2">IWM 1204 Fluid Mechanics Gr-A <br>
+                CBOT 1202 Crop Physiology and Food Quality
+            </td>
+        </tr>
+        <tr>
+            <td>Tuesday </td>
+            <td>CSM 1205 Computer Programming and Application</td>
+            <td>CBOT 1201 Crop Physiology and Food Quality</td>
+            <td>FET 1201 Energy and Mass Balance in Food Processing</td>
+            <td></td>
+            <td></td>
+            <td></td>
+
+            <td colspan="2">CSM 1206 Computer Programming and Application Gr-A <br>IWM 1204 Fluid Mechanics Gr-B</td>
+        </tr>
+        <tr>
+            <td>Wednesday
+
+            </td>
+            <td>IWM 1203 Fluid Mechanics</td>
+            <td>CSM 1203 Vector Analysis and Differential Equation</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+
+
+            <td colspan="2">CBOT 1202 Crop Physiology and Food Quality
+                <br>AS 1204 Animal Science
+            </td>
+        </tr>
+        <tr>
+            <td>CSM 1203 Vector Analysis and Differential Equation</td>
+            <td>CSM 1205 Computer Programming and Application</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td colspan="2">LAN 1202 Communicative English
+                <br>
+                CSM 1206 Computer Programming and Application
+            </td>
+        </tr>
+
+        </caption>
+    </table>
+
+
+
+
+
+
+    <div style="display:inline;">
+
+        <h4>Theory Class:Room-401 : Najmul Haque Vaban </h4>
+
+        <h4 id="receptor"><b>Practical class:</b> Receptive Lab</h4>
+
+    </div>
+
+
+
+
+
+
+
+    <h4 id="memo">Memo No.28/250 (100)/AET,Date:18.02.2026</h4>
+   
+   
+
+
+
+
+
+
+
+
+
+   
+   <div style="display: flex;">
+
+            
+   <div >
+
+     <h4 id="copy">Copy to information necessary action to:</h4>
+    <ol style="list-style-type: decimal;">
+        <li>
+            All Deans, Respestive Heads and Faculty Notice Board
+        </li>
+        <li>Advisor, Proctor, and Add. Register(Aca.)</li>
+    </ol>
+
+   </div>
+   
+
+
+<div style="margin: 0px 20%">
+    <table>
+        <caption>
+        <tr>
+            <td>B.Sc. Food Eng.
+                <br>Gr.A :ID (2507001-024) <br>Gr. B :ID (2507025-050)& Re-add
+            </td>
+        </tr>
+        </caption>
+  </table>
+</div>
+
+
+
+
+
+<div>
+
+    <h4 ><b>(Professor Dr.Md.Abdul Mojid) <br>Dean <br>
+        </b>Faculty of Agricultural Engineering and Technololgy</h4>
+
+     </div>   
+
+
+   </div>
+    
+
+</body>
+
+</html>
